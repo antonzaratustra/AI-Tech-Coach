@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume</title>
+    <style>
+        :root {
+            --bg-color: #1a1a1a;
+            --text-color: #e0e0e0;
+            --accent-color: #f97316;
+            --secondary-bg: #2a2a2a;
+            --font-main: 'Courier New', Courier, monospace;
+        }
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: var(--font-main);
+            margin: 0;
+            padding: 2rem;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        h1, h2, h3 {
+            color: var(--accent-color);
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        h1 {
+            border-bottom: 2px solid var(--accent-color);
+            padding-bottom: 0.5rem;
+            margin-bottom: 2rem;
+        }
+        .skill-tag {
+            display: inline-block;
+            padding: 0.2rem 0.5rem;
+            margin: 0.2rem;
+            border: 1px solid var(--text-color);
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+        .skill-tag.production {
+            border-color: var(--accent-color);
+            color: var(--accent-color);
+        }
+        .skill-tag.validated {
+            border-color: #fff;
+            color: #fff;
+        }
+        section {
+            margin-bottom: 2rem;
+        }
+        .project {
+            background-color: var(--secondary-bg);
+            padding: 1rem;
+            border-left: 3px solid var(--accent-color);
+            margin-bottom: 1rem;
+        }
+        .meta {
+            font-size: 0.8rem;
+            color: #888;
+            margin-top: 2rem;
+            border-top: 1px solid #333;
+            padding-top: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Антон Заратустра</h1>
+            <p>AI Automation Engineer | Building production-ready AI agents and automation systems end-to-end</p>
+        </header>
+
+        <section id="skills">
+            <h2>Validated Skills</h2>
+            <div class="skills-list">
+                <span class="skill-tag production">n8n workflow automation</span>
+                <span class="skill-tag validated">Gemini CLI: Skills & Tools</span>
+                <span class="skill-tag validated">REST API / FastAPI</span>
+            </div>
+        </section>
+
+        <section id="projects">
+            <h2>Production Projects</h2>
+            <div class="project">
+                <h3>[Project Name]</h3>
+                <p><strong>Description:</strong> [Description]</p>
+                <p><strong>Stack:</strong> [Stack]</p>
+                <p><strong>Result:</strong> [Result]</p>
+            </div>
+        </section>
+
+        <section id="education">
+            <h2>Education</h2>
+            <p>Специальность: Программное обеспечение ВТ и автоматизированных систем</p>
+        </section>
+
+        <footer class="meta">
+            Last updated: 2026-02-27 (Session 2)
+        </footer>
+    </div>
+</body>
+</html>
